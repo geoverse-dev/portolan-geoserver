@@ -8,8 +8,8 @@ the standalone CLI and the `portolan-cli` plugin entry point.
 Push a tag that matches the version in `pyproject.toml`:
 
 ```bash
-git tag v0.1.7
-git push origin v0.1.7
+git tag v0.1.8
+git push origin v0.1.8
 ```
 
 The release workflow installs the released `portolan-python` dependency, runs
@@ -26,8 +26,8 @@ Install both wheels directly from their GitHub releases:
 
 ```bash
 python -m pip install \
-  https://github.com/jemacchi/portolan-python/releases/download/v0.1.8/portolan_python-0.1.8-py3-none-any.whl \
-  https://github.com/jemacchi/portolan-geoserver/releases/download/v0.1.7/portolan_geoserver-0.1.7-py3-none-any.whl
+  https://github.com/geoverse-dev/portolan-python/releases/download/v0.1.9/portolan_python-0.1.9-py3-none-any.whl \
+  https://github.com/geoverse-dev/portolan-geoserver/releases/download/v0.1.8/portolan_geoserver-0.1.8-py3-none-any.whl
 ```
 
 `pip` resolves `click`, `geoservercloud`, and their dependencies from PyPI.
@@ -37,14 +37,14 @@ python -m pip install \
 Install a published version and its dependency chain with:
 
 ```bash
-python -m pip install portolan-geoserver==0.1.7
+python -m pip install portolan-geoserver==0.1.8
 ```
 
 Omit the version constraint to install the latest published version.
 
 ## Related package guides
 
-- [`portolan-python` distribution](https://github.com/jemacchi/portolan-python/blob/main/docs/distribution.md)
+- [`portolan-python` distribution](https://github.com/geoverse-dev/portolan-python/blob/main/docs/distribution.md)
   covers its wheel and installation options.
-- [`portolan-java` distribution](https://github.com/jemacchi/portolan-java/blob/main/docs/distribution.md)
+- [`portolan-java` distribution](https://github.com/geoverse-dev/portolan-java/blob/main/docs/distribution.md)
   covers its JAR, GitHub Packages, and Maven Central requirements.

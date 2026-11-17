@@ -12,7 +12,7 @@ on:
         type: string
 
 env:
-  PORTOLAN_PYTHON_VERSION: "0.1.8"
+  PORTOLAN_PYTHON_VERSION: "0.1.9"
   RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
 
 jobs:
@@ -33,7 +33,7 @@ jobs:
       - name: Install released core library
         run: >-
           python -m pip install
-          "https://github.com/jemacchi/portolan-python/releases/download/v${PORTOLAN_PYTHON_VERSION}/portolan_python-${PORTOLAN_PYTHON_VERSION}-py3-none-any.whl"
+          "https://github.com/geoverse-dev/portolan-python/releases/download/v${PORTOLAN_PYTHON_VERSION}/portolan_python-${PORTOLAN_PYTHON_VERSION}-py3-none-any.whl"
 
       - name: Install build and test tools
         run: python -m pip install --upgrade build twine ".[dev]"

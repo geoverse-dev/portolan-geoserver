@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "portolan-geoserver"
-version = "0.1.7"
+version = "0.1.8"
 description = "Publish Portolan catalogs to GeoServer."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -15,13 +15,13 @@ authors = [
 dependencies = [
   "click>=8.1.0",
   "geoservercloud>=0.8.12",
-  "portolan-python>=0.1.8,<0.2.0",
+  "portolan-python>=0.1.9,<0.2.0",
 ]
 
 [project.urls]
-Homepage = "https://github.com/jemacchi/portolan-geoserver"
-Repository = "https://github.com/jemacchi/portolan-geoserver"
-Documentation = "https://github.com/jemacchi/portolan-geoserver/tree/main/docs"
+Homepage = "https://github.com/geoverse-dev/portolan-geoserver"
+Repository = "https://github.com/geoverse-dev/portolan-geoserver"
+Documentation = "https://github.com/geoverse-dev/portolan-geoserver/tree/main/docs"
 
 [project.scripts]
 portolan-geoserver = "portolan_geoserver.cli:main"

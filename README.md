@@ -163,7 +163,7 @@ Answers questions such as:
 * What is the asset HREF?
 * What media type does it declare?
 * What Portolan metadata applies?
-* Is the catalog conformant?
+* What metadata and navigation does the catalog expose?
 
 ### `portolan-geoserver`
 

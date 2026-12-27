@@ -7,7 +7,7 @@ These examples assume a local Portolan catalog at `./catalog`.
 Install the released package and its dependencies from PyPI:
 
 ```bash
-python -m pip install portolan-geoserver==0.1.8
+python -m pip install portolan-geoserver==0.1.9
 ```
 
 Confirm that the standalone command and plugin metadata are available:

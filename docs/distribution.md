@@ -8,8 +8,8 @@ the standalone CLI and the `portolan-cli` plugin entry point.
 Push a tag that matches the version in `pyproject.toml`:
 
 ```bash
-git tag v0.1.9
-git push origin v0.1.9
+git tag v0.2.0
+git push origin v0.2.0
 ```
 
 The release workflow installs the released `portolan-python` dependency, runs
@@ -26,8 +26,8 @@ Install both wheels directly from their GitHub releases:
 
 ```bash
 python -m pip install \
-  https://github.com/geoverse-dev/portolan-python/releases/download/v1.0.0rc6/portolan_python-1.0.0rc6-py3-none-any.whl \
-  https://github.com/geoverse-dev/portolan-geoserver/releases/download/v0.1.9/portolan_geoserver-0.1.9-py3-none-any.whl
+  https://github.com/geoverse-dev/portolan-python/releases/download/v1.0.0/portolan_python-1.0.0-py3-none-any.whl \
+  https://github.com/geoverse-dev/portolan-geoserver/releases/download/v0.2.0/portolan_geoserver-0.2.0-py3-none-any.whl
 ```
 
 `pip` resolves `click`, `geoservercloud`, and their dependencies from PyPI.
@@ -37,7 +37,7 @@ python -m pip install \
 Install a published version and its dependency chain with:
 
 ```bash
-python -m pip install portolan-geoserver==0.1.9
+python -m pip install portolan-geoserver==0.2.0
 ```
 
 Omit the version constraint to install the latest published version.

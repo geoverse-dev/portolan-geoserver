@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   check:
-    name: Python ${{ matrix.python-version }} / portolan-python 1.0.0rc6
+    name: Python ${{ matrix.python-version }} / portolan-python 1.0.0
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -28,7 +28,7 @@ jobs:
           import sys
           from importlib.metadata import PackageNotFoundError, distribution, version
 
-          assert version("portolan-python") == "1.0.0rc6"
+          assert version("portolan-python") == "1.0.0"
           assert distribution("portolan-python").read_text("direct_url.json") is None
           if sys.version_info >= (3, 11):
               assert version("portolan-core") == "0.10.0"

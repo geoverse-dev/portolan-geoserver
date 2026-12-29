@@ -1197,7 +1197,7 @@ wheels = [
 
 [[package]]
 name = "portolan-geoserver"
-version = "0.1.9"
+version = "0.2.0"
 source = { editable = "." }
 dependencies = [
     { name = "click" },
@@ -1218,7 +1218,7 @@ requires-dist = [
     { name = "click", specifier = ">=8.1.0" },
     { name = "geoservercloud", specifier = ">=0.8.12" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.18.0" },
-    { name = "portolan-python", specifier = "==1.0.0rc6" },
+    { name = "portolan-python", specifier = "==1.0.0" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = ">=6.0.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.13.0" },
@@ -1227,14 +1227,14 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "portolan-python"
-version = "1.0.0rc6"
+version = "1.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "portolan-core", marker = "python_full_version >= '3.11'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4c/dd/085e9795eafeb73b5bf148ad8e5ee8a34d2134fc20d5e5743417a917d37f/portolan_python-1.0.0rc6.tar.gz", hash = "sha256:0a60892cde51d2a3fefe35b055aed7a6740acf9864b94fb9c6273d42fe70565d", size = 184866, upload-time = "2026-12-04T19:19:09.557Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8b/db/ea7b242cc83bf9d3524d9f243d5b07b7b8d388a2668dc2c35b33bae31bd8/portolan_python-1.0.0.tar.gz", hash = "sha256:a34893ae07903828fea5a11b1e9c259d9b61968867380c1731c4be98f4318370", size = 184936, upload-time = "2026-12-29T16:12:26.266Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7e/38/61df5298e964cef0673f5dbe4a00f2dd752dd6e1d912dcb1e92c35c101e3/portolan_python-1.0.0rc6-py3-none-any.whl", hash = "sha256:7e7f2c8451f425f3d2b69df361e2658736e834ca730c829168dde100d52ecb11", size = 25966, upload-time = "2026-12-04T19:19:08.634Z" },
+    { url = "https://files.pythonhosted.org/packages/fd/f4/3fc9be07a55f3414cdc9b098ae57cb5a1e9ebb9bc79ff5baeb7b18039f0c/portolan_python-1.0.0-py3-none-any.whl", hash = "sha256:3a15de71d14c40f9ed5c8b674ceddec91e5e25fee8a91c26ba3972ac5fdce129", size = 25944, upload-time = "2026-12-29T16:12:25.352Z" },
 ]
 
 [[package]]

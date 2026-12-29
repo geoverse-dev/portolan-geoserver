@@ -1,7 +1,7 @@
 # Development
 
 The project uses `uv`. The package metadata and lock file pin the published
-`portolan-python==1.0.0rc6` wheel. A checkout does not depend on a sibling
+`portolan-python==1.0.0` wheel. A checkout does not depend on a sibling
 repository.
 
 ## Setup
